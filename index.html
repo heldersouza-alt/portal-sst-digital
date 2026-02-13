@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal SST Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- LOGIN -->
+  <section id="view-login" class="view active">
+    <div class="container">
+      <h1>Portal SST Digital</h1>
+      <h2>Login</h2>
+
+      <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginSenha" placeholder="Senha" required>
+        <button type="submit" class="btn">Entrar</button>
+      </form>
+
+      <p>Não possui conta?</p>
+      <button class="btn-secundario" onclick="navegar('view-cadastro')">
+        Cadastrar usuário
+      </button>
+    </div>
+  </section>
+
+  <!-- CADASTRO -->
+  <section id="view-cadastro" class="view">
+    <div class="container">
+      <h1>Cadastro de Usuário</h1>
+
+      <form id="cadastroForm">
+        <input type="text" id="cadNome" placeholder="Nome completo" required>
+        <input type="email" id="cadEmail" placeholder="Email" required>
+        <input type="password" id="cadSenha" placeholder="Senha" required>
+        <button type="submit" class="btn">Cadastrar</button>
+      </form>
+
+      <button class="btn-secundario" onclick="navegar('view-login')">
+        Voltar para Login
+      </button>
+    </div>
+  </section>
+
+  <!-- PAINEL -->
+  <section id="view-painel" class="view">
+    <div class="container">
+      <h1>Painel Geral</h1>
+      <p>Bem-vindo, <strong id="usuarioLogado"></strong></p>
+
+      <div class="grid">
+        <button class="btn">Cadastrar Colaborador</button>
+        <button class="btn">Movimentar Colaborador</button>
+        <button class="btn">Gestão de Férias</button>
+        <button class="btn">Afastados</button>
+        <button class="btn">Gestão de Acidentes</button>
+        <button class="btn">CIPA</button>
+        <button class="btn">Empresas Terceiras</button>
+        <button class="btn">Vincular Documentações</button>
+      </div>
+
+      <button class="btn-logout" onclick="logout()">Sair</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
